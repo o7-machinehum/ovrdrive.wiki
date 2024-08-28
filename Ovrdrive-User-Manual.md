@@ -14,7 +14,7 @@ To enable the self-destruct mode, follow these steps.
 4. Take an exacto knife and cut the material between the two contacts. You will know you are finished when the resistance has gone very high or to infinity.
 5. Device is now in self destruct mode
 
-<img width="803" alt="image" src="https://github.com/user-attachments/assets/fa3d7733-00e0-4cdc-99db-ce1910769a85">
+<img width="756" alt="image" src="https://github.com/user-attachments/assets/f6e5eeb1-3639-4aa7-9373-2f48ab326386">
 
 ## Source Code
 I was a little short on board space, so I chose the ATTiny25 because I didn't have space for a 5V->3.3V regulator. It's certainly not the most advanced chip, but it does the trick. Here is the [link to the source code](https://github.com/o7-machinehum/ovrdrive/tree/master/fw). All further information is documented in the readme there.
