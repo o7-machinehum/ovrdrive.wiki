@@ -1,4 +1,3 @@
-# Ovrdrive User Manual
 Ovrdrive is a purpose-built security-focused USB drive. If the user doesn't plug it in three times rapidly, the drive will appear completely blank. It is entirely open source, and all the tools used to build it are open source.
 
 ## Normal Operation
