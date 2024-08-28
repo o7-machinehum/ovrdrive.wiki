@@ -1,5 +1,7 @@
 Ovrdrive is a purpose-built security-focused USB drive. The drive will appear completely blank if the user doesn't plug it in three times rapidly. It is entirely open source, and all the tools used to build it are open.
 
+![image](https://github.com/user-attachments/assets/9bcdee37-bccb-4033-8f7c-bb2189ba1ff2)
+
 ## Normal Operation
 When you first get the device, you don't need to do anything special to use it. Plugging it in normally will appear broken, but if you plug it in three times rapidly, it will show up. All devices are formatted to FAT32, but of course, you can use whatever partition scheme you want.
 
